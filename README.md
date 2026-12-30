@@ -47,4 +47,6 @@ The selected source cells retain the original architectures, parameters and trai
 
 ## Data access
 
-Medical images, patient identifiers, feature arrays and trained weights are not distributed. The notebook runs require independently authorised local data. This is a research implementation, not a clinically validated diagnostic tool.
+Dataset: [Pesplanus Two Class Dataset (Kaggle)](https://www.kaggle.com/datasets/suleyman32/pesplanus-two-class-dataset). The data source was described by Gül et al. (2023) in [A Novel Deep Transfer Learning-Based Approach for Automated Pes Planus Diagnosis Using X-ray Image](https://doi.org/10.3390/diagnostics13091662). It comprises 842 lateral foot radiographs from 421 patients (440 normal and 402 pes planus images).
+
+Download the dataset from the original source, subject to its access and usage terms, and arrange it locally as shown above. Medical images, patient identifiers, feature arrays and trained weights are not redistributed here. This is a research implementation, not a clinically validated diagnostic tool.
