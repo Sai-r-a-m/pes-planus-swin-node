@@ -41,7 +41,27 @@ Pesplanus Dataset/
 
 It creates the split directory and NumPy feature/label arrays locally. Existing split directories are reused by the original loader.
 
-The feature extraction notebook was originally run with Python 3.9 and requires TensorFlow, TensorFlow Hub, NumPy, scikit-learn and XGBoost. The NODE notebook was originally run with Python 3.10 and requires PyTorch, PyTorch Tabular, pandas, NumPy and scikit-learn. The original TensorFlow Hub model must be available to extract features. Compatible package versions depend on the local compute environment.
+## Environment and reproducibility
+
+The saved notebook metadata identifies two original Python environments:
+
+| Notebook | Python version | Direct dependencies |
+| --- | --- | --- |
+| `pesplanus_outputMain.ipynb` | 3.9.20 | [requirements-swin.in](requirements-swin.in) |
+| `pesCont.ipynb` | 3.10.19 | [requirements-node.in](requirements-node.in) |
+
+Use separate environments for the TensorFlow and PyTorch stages. For example, with Conda:
+
+```bash
+conda create -n pesplanus-swin python=3.9.20
+conda create -n pesplanus-node python=3.10.19
+```
+
+The dependency lists identify the packages imported or required by the notebooks. They are intentionally unpinned until the original package versions are recovered; installing the newest compatible packages is not guaranteed to reproduce the original environment. The original TensorFlow Hub model must be accessible for feature extraction. PyTorch installation also depends on the platform and GPU/CUDA configuration.
+
+Once the matching package versions are installed, run the Swin notebook from the repository root with the first environment's kernel, then use the second environment's kernel for the NODE notebook. Both notebooks expect the same local working directory and the feature arrays created by the first notebook. For a fresh historical split, use a new working directory with the original dataset and no pre-existing split directory; do not mix arrays from other experiments.
+
+The original saved results are documented above. The cleaned notebooks have not yet been run end to end in a fresh environment.
 
 The selected source cells retain the original architectures, parameters and training logic. Only unrelated experimental cells/classifiers, notebook outputs and duplicate code were removed; feature file name casing was aligned with the saved arrays for case-sensitive systems.
 
