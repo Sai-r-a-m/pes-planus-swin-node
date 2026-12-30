@@ -40,8 +40,8 @@ This repository focuses on the proposed Swin architecture rather than reproducin
 
 ## Notebooks
 
-- `pesplanus_outputMain.ipynb`: original dataset preparation, Swin feature extraction and conventional classifier cells.
-- `pesCont.ipynb`: original NODE training and evaluation cell.
+- `01_swin_feature_extraction_and_classification.ipynb`: original dataset preparation, Swin feature extraction and conventional classifier cells.
+- `02_node_training_and_evaluation.ipynb`: original NODE training and evaluation cell.
 
 Run the first notebook before the second, from the repository root. The original code expects a locally authorised dataset with the following structure:
 
@@ -59,8 +59,8 @@ The saved notebook metadata identifies two original Python environments:
 
 | Notebook | Python version | Direct dependencies |
 | --- | --- | --- |
-| `pesplanus_outputMain.ipynb` | 3.9.20 | [requirements-swin.in](requirements-swin.in) |
-| `pesCont.ipynb` | 3.10.19 | [requirements-node.in](requirements-node.in) |
+| `01_swin_feature_extraction_and_classification.ipynb` | 3.9.20 | [requirements-swin.in](requirements-swin.in) |
+| `02_node_training_and_evaluation.ipynb` | 3.10.19 | [requirements-node.in](requirements-node.in) |
 
 Use separate environments for the TensorFlow and PyTorch stages. For example, with Conda:
 

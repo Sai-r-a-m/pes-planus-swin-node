@@ -1,4 +1,4 @@
-# Direct dependencies for pesplanus_outputMain.ipynb (Python 3.9.20).
+# Direct dependencies for 01_swin_feature_extraction_and_classification.ipynb (Python 3.9.20).
 # Unpinned pending recovery of the original environment; not a tested lockfile.
 tensorflow
 tensorflow-hub

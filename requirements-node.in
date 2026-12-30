@@ -1,4 +1,4 @@
-# Direct dependencies for pesCont.ipynb (Python 3.10.19).
+# Direct dependencies for 02_node_training_and_evaluation.ipynb (Python 3.10.19).
 # Unpinned pending recovery of the original environment; not a tested lockfile.
 torch
 pytorch-tabular
