@@ -2,6 +2,18 @@
 
 This repository contains the Swin-based part of my undergraduate research on binary pes planus classification from foot images. The proposed architecture combines a pretrained Swin Transformer with a Neural Oblivious Decision Ensemble (NODE). XGBoost, AdaBoost and Random Forest are included as alternative classifiers on the extracted features.
 
+## Associated paper
+
+**Swin Transformer-Based Automated Diagnosis of Pes Planus Using Neural Oblivious Decision Ensembles and Hyperparameter Optimization**
+
+**Authors:** Sairam B Subramaniam, Tarika Devi Vijayaraj and Bhuvanya R
+
+**Conference:** [6th International Conference on Paradigms of Communication, Computing and Data Analytics (PCCDA 2026)](https://www.scrs.in/conference/pccda2026), Sejong University, Seoul, South Korea, June 27–28, 2026.
+
+**Proceedings series:** Springer, [Lecture Notes in Networks and Systems (LNNS)](https://link.springer.com/series/15179).
+
+**Publication status:** Accepted; proceedings publication pending.
+
 ## Method
 
 - Resize the images to 224 × 224 and rescale pixel values.
