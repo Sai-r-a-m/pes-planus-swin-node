@@ -1,0 +1,9 @@
+# Direct dependencies for pesplanus_outputMain.ipynb (Python 3.9.20).
+# Unpinned pending recovery of the original environment; not a tested lockfile.
+tensorflow
+tensorflow-hub
+numpy
+scikit-learn
+xgboost
+Pillow
+ipykernel
